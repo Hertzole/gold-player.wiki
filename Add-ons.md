@@ -1,0 +1,2 @@
+## Add-ons
+Gold Player features one add-on as of right now; interaction. Add-ons are things that work well together with Gold Player. Some are directly connected to Gold Player, some can be used without Gold Player.
